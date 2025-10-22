@@ -1,0 +1,47 @@
+body {
+  background-color: #eee;
+  display: grid;
+  place-content: center;
+  height: 100vh;
+}
+
+div{
+  background-color: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 4px 8px 4px #ddd
+}
+
+div > h3 {
+  color: blue;
+  text-align: center;
+  font-size: 35px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+input {
+  display: block;
+  width: 200px;
+  padding: 10px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  border: 1px solid grey;
+}
+
+
+button {
+  color: white;
+  background-color: blue;
+  width: 95%;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+}
+
+
+section {
+  background-color: rgba(61, 43, 226, 0.69);
+  padding: 10px;
+  margin-top: 20px;
+  border-radius: 10px;
+}
